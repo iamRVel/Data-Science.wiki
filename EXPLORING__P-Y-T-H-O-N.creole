@@ -1,0 +1,23 @@
+**Welcome to the Python Data science wiki!**
+
+Exploring the way of data sets and developing a deep understanding of the data is one of the significant important skills every data guy should possess. Genrally people estimate data time spent on these activities can go as high as 80% of the project time in some cases.
+
+Python has been gaining a lot of ground as a preferred tool for data scientists lately, and for the right reasons. It's programmer friendly language, memory efficient programming on large-scale systems with a different wide set of application like Data science and web products, scripting etc.
+
+In this journey, I will explore P Y T H O N from scratch, learning python using Anaconda Jupiter Notebook.
+
+**Python concepts:**
+
+Learning Python for Data analytics (Introduction, Flow control, Functions, Data types, Files, Objects/class, etc.) 
+
+**Data science libraries** 
+
+* Scipy,
+* NumPy, 
+* Matplotlib, 
+* Seaborn,
+* Pandas to perform data exploration. 
+
+These are powerful libraries to perform data exploration in Python. The idea is to create an awareness to who are moving Data science field it helps them to find their own way to materialize themselves frequently. 
+
+I am using iPython Notebook to perform python experiments and would recommend the same for its natural fit for rest.
